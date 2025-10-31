@@ -1,0 +1,20 @@
+IMPLEMENTING GOOGLE AUTHENTICATION IN REACT
+
+1. Go to google console
+2. Create a project
+3. In that project go to api and libraries
+4. go to credentials
+5. create a oAuth by providing details
+6. create a client user by providing port and etc..we will get client id from it.
+7. install npm i @react-oauth/google in react app.
+8. wrap the app in main.jsx with GoogleOAuthProvider provide client id as its argument
+9. use GoogleLogin (code from documentation) in wherever you want the google AUTHENTICATION
+
+
+
+
+ passing the state as "props" through nested components is called "props drilling".
+ 
+React Context is a way to manage state globally.
+
+Context API in React is used to share data across the components without passing the props manually through every level. It allows to create global state of data providing global access to all the components.
